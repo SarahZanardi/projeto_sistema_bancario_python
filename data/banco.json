@@ -1,0 +1,72 @@
+{
+  "clientes": [
+    {
+      "id": "0a70b5c0-4788-41fb-8478-e434977802dd",
+      "nome": "Rebeca Zanardi ",
+      "documento": "478.899.848.39",
+      "email": "rebecaznardi@gmail.com"
+    },
+    {
+      "id": "96da040f-8d0c-415a-b6ea-223a0c3b35ba",
+      "nome": "Sarah Zanardi",
+      "documento": "455.899.839-39",
+      "email": ""
+    }
+  ],
+  "contas": [
+    {
+      "numero": "cd03687c",
+      "cliente_id": "0a70b5c0-4788-41fb-8478-e434977802dd",
+      "saldo": 20.0,
+      "limite_saque_diario": 1000.0,
+      "saques_hoje": 0.0,
+      "atualizacao": "2025-08-19 00:02:34.174655"
+    },
+    {
+      "numero": "5023cf8c",
+      "cliente_id": "0a70b5c0-4788-41fb-8478-e434977802dd",
+      "saldo": 880.0,
+      "limite_saque_diario": 1000.0,
+      "saques_hoje": 120.0,
+      "atualizacao": "2025-08-19 00:02:34.174643"
+    }
+  ],
+  "transacoes": [
+    {
+      "id": "64a7fcc7-8db2-4b20-bf7e-d14ea6a6b1c3",
+      "conta_origem": null,
+      "conta_destino": "5023cf8c",
+      "tipo": "DEPOSITO",
+      "valor": 1000.0,
+      "timestamp": "2025-08-19 00:01:22.500690",
+      "descricao": "Depósito via dashboard"
+    },
+    {
+      "id": "1d7e220d-e1a0-4ec6-9855-9ef9aa106401",
+      "conta_origem": "5023cf8c",
+      "conta_destino": null,
+      "tipo": "SAQUE",
+      "valor": 100.0,
+      "timestamp": "2025-08-19 00:01:38.532968",
+      "descricao": "Saque via dashboard"
+    },
+    {
+      "id": "7eaa77a0-70d8-4238-8a6d-efb0f3c223bd",
+      "conta_origem": "5023cf8c",
+      "conta_destino": "cd03687c",
+      "tipo": "TRANSFERENCIA",
+      "valor": 20.0,
+      "timestamp": "2025-08-19 00:02:34.193417",
+      "descricao": "Transferência via dashboard"
+    },
+    {
+      "id": "62f4db8a-ef3d-4b82-ad92-83050d3fcce4",
+      "conta_origem": "5023cf8c",
+      "conta_destino": "cd03687c",
+      "tipo": "TRANSFERENCIA",
+      "valor": 20.0,
+      "timestamp": "2025-08-19 00:02:34.193440",
+      "descricao": "Transferência recebida"
+    }
+  ]
+}
